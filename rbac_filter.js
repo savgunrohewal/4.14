@@ -13,6 +13,7 @@ function filterUserResponse(user, requesterRole) {
         };
     }
 
+    //this is the js file
     return {
         user_id: user.user_id,
         name: user.name
